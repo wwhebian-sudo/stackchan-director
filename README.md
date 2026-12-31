@@ -1,3 +1,15 @@
+<!-- en-overview-added -->
+> **English Overview** · *Full Chinese documentation is preserved below.*
+
+# stackchan-director
+
+Dual-device **StackChan + Cardputer** Director/Actor coordinated firmware.
+
+- **Hardware / Platform**: StackChan + Cardputer ADV
+- **Author**: [Hebian (`wwhebian-sudo`)](https://github.com/wwhebian-sudo)
+
+---
+
 # StackChan Director / Actor（含 Cardputer 导演台）
 
 双设备互动系统，由两个必须配对烧录的固件 + 一个可选桥接服务组成：
